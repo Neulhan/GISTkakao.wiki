@@ -1,3 +1,6 @@
+- post 요청
+- 정해진 response 양식
+- output에 카드뭉치
 ```python
 
 @api_view(['POST'])
@@ -59,6 +62,3 @@ def drf_test_post(request):
         }
         return Response(context)
 ```
-# post 요청
-# 정해진 response 양식
-# output에 카드뭉치
